@@ -6,4 +6,4 @@ The naming scheme is that:
 
 1. Soon I hope that we will no longer need to have all the other stuff, and the repo Doc-Foo will have all the foo documents. 
 
-1. Not all subjects have a separate repo.
+1. Not all subjects have a separate repo, so also look in [commonaccord.org] and elsewhere.
