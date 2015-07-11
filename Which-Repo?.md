@@ -1,4 +1,4 @@
-The naming scheme is that the:
+The naming scheme is that:
 
 1. A repository called Site-Foo will have a folder called Doc/Foo that is the official, most up-to-date version on the subject "Foo."  It can have other documents, too, but those are in support and aren't official.  (Soon I hope that we will solve this management problem, with a git function or via browser-based rendering.)  
 
